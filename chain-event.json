@@ -1,0 +1,22 @@
+{
+  "pubkey": "d67d8a3bee60335c4d857a059c6920ebc6bae20b9ab42acb4502cae19ba5ef5f",
+  "created_at": 1798326396,
+  "kind": 3500,
+  "tags": [
+    [
+      "n",
+      "sidestr:dream"
+    ],
+    [
+      "t",
+      "sidestr"
+    ],
+    [
+      "alt",
+      "sidestr chain document sidestr:dream"
+    ]
+  ],
+  "content": "{\"id\":\"sidestr:dream\",\"name\":\"dream\",\"parent\":\"tbtc5\",\"comment\":\"DreamLab's DREAM play-token chain beside Bitcoin testnet5 (BIP95), replacing sidestr:dreamlab. Level 1, one signer. Coins carry no value.\",\"challenge\":\"5120d67d8a3bee60335c4d857a059c6920ebc6bae20b9ab42acb4502cae19ba5ef5f\",\"powLimit\":\"7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff\",\"addressPrefix\":\"dream\",\"magic\":\"a814e95c\",\"pegConfirmations\":6,\"refundBlocks\":10000,\"pegoutBlocks\":144,\"pegoutMin\":10000,\"minFeeRate\":1,\"genesisTime\":1798317022,\"pegs\":[],\"genesisHash\":\"1efd9f4299f2ac10f40f489c669fec00a35d68903ae58309f53d14cff8bc4328\",\"depth\":0,\"containment\":{\"parent\":\"tbtc5\",\"currencyPin\":\"tbtc5\",\"cashOut\":false,\"pegConfirmations\":6,\"refundBlocks\":10000,\"protocolProfile\":\"sidestr/0.0.5\"},\"containmentDigest\":\"sha256:d0a325905710f6f75efbc77eb27d0e2cc367aaf1a39c1a3c057d54defdd7ae0a\"}",
+  "id": "e02601253f422fa113d7abc8d260b7e1de8513567733ceb2888caca3eeb70f11",
+  "sig": "7c175bac2c0f6ae2a1f2f37b99517d0a2309e75e2bcce1424a3b956bbfed04ae990e782dcc8f41c6d853bc2a60e2b0973c4a75a7584cf269b9d835b377963e62"
+}
